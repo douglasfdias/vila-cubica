@@ -45,7 +45,44 @@
 .mnote{display:flex;gap:8px;align-items:center;background:var(--night-2);border-radius:12px;padding:7px 10px;font:500 14px/1.3 var(--font-body);color:var(--cream)}
 .mnote svg{flex:none}
 .row.mact{flex-wrap:nowrap}
+.row.mact .btn.big{font-size:22px;padding-left:18px;padding-right:18px}
 .mcard .route div{font-size:10.5px}
+/* registro de pedalada e piloto automático */
+#bReg.vreg{position:absolute;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 118px)}
+.regs h2{margin:0}
+.regs .row{flex-wrap:nowrap}
+.regs h3{margin:2px 0 -4px}
+.reghead{display:flex;gap:12px;align-items:center}
+.reghead .spark{width:52px;height:52px}
+.regdias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px}
+.regdias::-webkit-scrollbar{display:none}
+.rday{all:unset;box-sizing:border-box;flex:none;width:60px;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0 7px;border-radius:14px;background:var(--night-2);border:3px solid var(--edge);box-shadow:0 3px 0 var(--edge);cursor:pointer;color:var(--muted);font:600 11px var(--font-body);position:relative}
+.rday b{font:400 22px/1.05 var(--font-display);color:#fff}
+.rday.on{background:var(--sun);color:var(--ink)}.rday.on b{color:var(--ink)}
+.rday:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.rday .dot{position:absolute;top:-6px;right:-6px;width:20px;height:20px}
+.regmin{display:flex;align-items:center;justify-content:center;gap:18px}
+.odo{min-width:132px;text-align:center;background:#0b1233;border:3px solid var(--edge);border-radius:16px;padding:6px 10px 8px;box-shadow:inset 0 0 0 2px rgba(63,240,255,.25),0 0 18px rgba(63,240,255,.25)}
+.odo b{display:block;font:400 52px/1 var(--font-display);color:var(--energy);text-shadow:0 0 12px rgba(63,240,255,.6);font-variant-numeric:tabular-nums}
+.odo span{font:600 12px var(--font-body);color:var(--muted);letter-spacing:.6px;text-transform:uppercase}
+.regq{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.regq button{all:unset;box-sizing:border-box;min-width:48px;height:38px;padding:0 10px;display:grid;place-items:center;border-radius:12px;background:var(--night-2);border:3px solid var(--edge);box-shadow:0 3px 0 var(--edge);font:400 17px var(--font-display);color:var(--cream);cursor:pointer}
+.regq button.on{background:var(--energy);color:var(--ink)}
+.regq button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+#regEsf .opt svg{width:40px;height:40px;display:block;margin:0 auto 4px}
+.regprev{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:var(--night-2);border-radius:14px;padding:9px 10px;font:600 13px var(--font-body);color:var(--cream)}
+.regprev span{display:inline-flex;align-items:center;gap:5px;background:var(--night);border:2px solid var(--edge);border-radius:10px;padding:3px 9px}
+.regprev span.ok{background:var(--sun);color:var(--ink)}
+.regprev p{flex-basis:100%;margin:2px 0 0;text-align:center;color:var(--muted);font-weight:500}
+#autoB.autob{position:absolute;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 112px);display:flex;align-items:center;gap:10px;padding:10px 10px 10px 12px;border-color:var(--energy)}
+.autob .spark{animation:spk .5s ease-in-out infinite}
+.autob b{display:block;font:400 16px/1.1 var(--font-display);color:#fff}
+.mauto{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;padding:8px 12px;border-radius:12px;background:#4a2f7a;border:3px solid var(--edge);box-shadow:0 3px 0 var(--edge);color:var(--cream);font:500 14px var(--font-body);cursor:pointer}
+.mauto b{font:400 16px var(--font-display);color:#fff}
+.mauto:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.autob small{font:600 13px var(--font-body);color:var(--energy);font-variant-numeric:tabular-nums}
+.autob .x{all:unset;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--night-2);border:2px solid var(--edge);color:var(--muted);cursor:pointer;flex:none}
+.stk .tela{width:12px;height:12px}
 .rmarcos{position:absolute;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 104px);display:flex;gap:6px;justify-content:center}
 .rmc{all:unset;box-sizing:border-box;flex:1;max-width:92px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px 7px;border-radius:14px;background:rgba(31,40,80,.92);border:3px solid var(--edge);box-shadow:0 3px 0 var(--edge);cursor:pointer;color:var(--muted)}
 .rmc b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--night-2);border:2px solid var(--edge);font:400 16px var(--font-display);color:var(--muted)}
@@ -499,6 +536,8 @@ input[type=range]{width:100%;accent-color:var(--sun)}
 .pill:active{transform:translateY(5px);box-shadow:0 2px 0 var(--edge)}
 .pill:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .pill.wide{width:100%}
+.dcard .pill,.caldet .pill{all:unset;display:inline-block;font:600 12px var(--font-body);border-radius:8px;padding:2px 8px;margin-left:6px;background:var(--leaf);color:var(--ink);white-space:nowrap}
+.dcard .pill.wait,.caldet .pill.wait{background:var(--sun)}
 .botbar{position:absolute;left:max(14px,env(safe-area-inset-left,0px));right:max(14px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 22px);display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
 .botbar.center{justify-content:center}
 #toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 150px);transform:translate(-50%,10px);opacity:0;z-index:45;background:#fff;color:var(--ink);border:3px solid var(--edge);border-radius:14px;padding:7px 14px;font:700 14px var(--font-body);box-shadow:0 4px 0 var(--edge);transition:opacity .18s,transform .18s;pointer-events:none;white-space:nowrap;display:flex;align-items:center;gap:8px}
@@ -540,6 +579,8 @@ input[type=range]{width:100%;accent-color:var(--sun)}
     <button class="pill" id="bViajar">Viajar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
     <button class="rbtn" id="bHist"><i data-ic="book"></i><span>História</span></button>
   </div>
+  <button class="rbtn blue vreg" id="bReg" aria-label="Registrar pedalada"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h10l3 3v15H6z"/><path d="M13 8l-3 5h4l-3 5" stroke-width="2.4"/></svg></i><span>Registrar</span></button>
+  <div class="autob card pe" id="autoB" hidden><div class="spark" aria-hidden="true"></div><div class="grow" style="min-width:0"><b>Faísca dirigindo</b><small id="autoT">0 min</small></div><button class="btn" id="autoOk" style="font-size:20px;padding:0 16px">Cheguei!</button><button class="x" id="autoX" aria-label="Cancelar piloto automático"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
 </div>
 
 <!-- HISTÓRIA -->
@@ -803,6 +844,34 @@ input[type=range]{width:100%;accent-color:var(--sun)}
   <div class="sheet card">
     <div class="row"><h2>Recados</h2><span class="grow"></span><button class="btn ghost" data-close>Fechar</button></div>
     <div class="notebook" id="recList"></div>
+  </div>
+</div>
+
+<div class="modal" id="M-reg" hidden>
+  <div class="sheet card regs">
+    <div class="reghead"><div class="spark" aria-hidden="true"></div><div style="min-width:0"><h2 id="regTitle">Diário de bordo</h2><p class="small" id="regSub">Pedalou vendo um vídeo? Conta pra Faísca, que ela leva a energia até a torre!</p></div></div>
+    <div id="regDiaBox"><h3>Quando foi?</h3><div class="regdias" id="regDias"></div></div>
+    <h3>Quantos minutos?</h3>
+    <div class="regmin">
+      <button class="rbtn sm" data-rm="-5" aria-label="Menos 5 minutos"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></i><span>5</span></button>
+      <div class="odo" aria-live="polite"><b id="regMin">20</b><span>minutos</span></div>
+      <button class="rbtn sm" data-rm="5" aria-label="Mais 5 minutos"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></i><span>5</span></button>
+    </div>
+    <div class="regq" id="regQ"></div>
+    <h3>Como foi o esforço?</h3>
+    <div class="gears" id="regEsf"></div>
+    <div class="regprev" id="regPrev"></div>
+    <div class="row"><button class="btn ghost" data-close>Agora não</button><span class="grow"></span><button class="btn big" id="regOk">Registrar!</button></div>
+  </div>
+</div>
+
+<div class="modal center" id="M-auto" hidden>
+  <div class="sheet card regs" style="text-align:center;align-items:center">
+    <div class="spark" aria-hidden="true" style="width:64px;height:64px"></div>
+    <h2>Piloto automático</h2>
+    <p>Pode assistir seu vídeo! A Faísca dirige até <b id="autoReg">Campos</b> enquanto você pedala.</p>
+    <p class="small">Quando terminar, volte aqui e toque em <b>Cheguei!</b> O tempo conta sozinho, mesmo com o app fechado.</p>
+    <div class="row" style="width:100%"><button class="btn ghost" data-close>Agora não</button><span class="grow"></span><button class="btn big" id="autoGo">Partiu!</button></div>
   </div>
 </div>
 
@@ -1492,11 +1561,12 @@ const regLit=id=>mapaS().acesas[id].length;
 const regDone=id=>regLit(id)>=TORRES_REG;
 const regOpen=id=>{const i=REG_IDX[id];return i==null||i===0||regDone(REGIOES[i-1].id);};
 function dayKey(t){const d=new Date(t);return d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();}
-function torreHoje(){const k=dayKey(Date.now());return REGIOES.some(r=>mapaS().acesas[r.id].some(t=>t&&dayKey(t)===k));}
+function torreNoDia(t){const k=dayKey(t);return REGIOES.some(r=>mapaS().acesas[r.id].some(x=>x&&dayKey(x)===k));}
+function torreHoje(){return torreNoDia(Date.now());}
 function regAtual(){for(const r of REGIOES)if(!regDone(r.id))return r.id;return REGIOES[REGIOES.length-1].id;}
 /* viagem completa: acende no máximo uma torre por dia, na região do trajeto */
-function acenderTorre(){const id=ROTA_REG,rg=REGIOES[REG_IDX[id]];if(regDone(id))return{completa:true,rg};if(torreHoje())return{hoje:true,rg};
-  mapaS().acesas[id].push(Date.now());S.torres+=1;const n=regLit(id),nx=n>=TORRES_REG?REGIOES[REG_IDX[id]+1]:null;if(nx)S.mapa.nova=nx.id;return{nova:true,n,rg,abriu:nx};}
+function acenderTorre(t,reg){t=t||Date.now();const id=reg||ROTA_REG,rg=REGIOES[REG_IDX[id]];if(regDone(id))return{completa:true,rg};if(torreNoDia(t))return{hoje:true,rg,passado:dayKey(t)!==dayKey(Date.now())};
+  mapaS().acesas[id].push(t);S.torres+=1;const n=regLit(id),nx=n>=TORRES_REG?REGIOES[REG_IDX[id]+1]:null;if(nx)S.mapa.nova=nx.id;return{nova:true,n,rg,abriu:nx};}
 let ROTA=[],ROTA_END=0,ROTA_REG='campos';
 function setRota(id){const rg=REGIOES[REG_IDX[id]]||REGIOES[0];ROTA=rg.rota.map(s=>Object.assign({},s,{L:Math.round(s.w*140)}));let a=0;ROTA.forEach(s=>{s.x0=a;a+=s.L;});ROTA_END=a;ROTA_REG=rg.id;mapaS().reg=rg.id;}
 setRota(mapaS().reg);
@@ -1612,7 +1682,7 @@ const vila=(function(){
       if(['enter','inside','exit'].includes(W.state)||(W.state==='walk'&&!W.path.length)){W.state='idle';W.timer=.6;}
       HINT.get=null;const pinWrap=$('#pins');pinWrap.innerHTML='';pins=pinsDef.map(([k,label])=>{const el=document.createElement('div');el.className='pin'+(k==='portao'?' hot':'');el.innerHTML='<span>'+label+'</span>';
         el.addEventListener('click',()=>act(k));pinWrap.appendChild(el);return{el,o:B[k]};});
-      refreshVila();},
+      refreshVila();refreshAuto();},
     exit(){$('#pins').innerHTML='';pins=[];},
     resize(){D=dist();},
     update(dt,t){if(!down){yaw+=vel*dt;vel*=Math.pow(.05,dt);}placeCam();
@@ -2360,26 +2430,36 @@ function openBau(completed){Motor.stop();wakeOff();
   const simMin=T.active/(S.demo?SEC_DEMO:60),mult=GEARS[T.gear].mult*ENGINES[S.engine].mult;
   const xp=Math.round(simMin*10*mult)+(completed&&!T.downshift?20:0)+(T.coragem?10:0);
   const bl=Math.round(simMin*3*mult)+(completed?30:0);
-  const bau=simMin>=10-.01;const rare=bau&&!S.adesivo&&Math.random()<.5;
+  darPremio({xp,bl,bau:simMin>=10-.01,completed,falta:Math.max(1,Math.ceil(10-simMin)),marcha:completed&&!T.downshift,coragem:T.coragem,
+    log:simMin>.05?{t:Date.now(),min:Math.round(simMin*10)/10,done:!!completed,down:!!T.downshift,cor:!!T.coragem,gear:T.gear,demo:!!S.demo,cambio:S.cambio,carro:S.carro}:null});}
+/* pedalada sem a viagem guiada (piloto automático ou registro): mesmo valor por minuto, torre com 15 min ou mais, uma por dia */
+const TORRE_MIN=15,REG_MAX=90;
+const ESF={leve:{nome:'Leve',mult:.8},medio:{nome:'Médio',mult:1},puxado:{nome:'Puxado',mult:1.2}};
+function valorLivre(min,esf){const m=(ESF[esf]||ESF.medio).mult,ok=min>=TORRE_MIN;return{xp:Math.round(min*10*m)+(ok?20:0),bl:Math.round(min*3*m)+(ok?30:0),bau:min>=10,torre:ok};}
+function bauLivre(o){Motor.stop();const min=clamp(Math.round(o.min),1,REG_MAX),v=valorLivre(min,o.esf),t=o.t||Date.now();
+  darPremio({xp:v.xp,bl:v.bl,bau:v.bau,completed:v.torre,t,reg:o.reg||regAtual(),falta:Math.max(1,10-min),livre:o.tipo,
+    log:{t,min,done:v.torre,bau:v.bau,tipo:o.tipo,esf:o.esf,carro:S.carro}});}
+function darPremio(o){
+  const bau=o.bau,completed=o.completed;const rare=bau&&!S.adesivo&&Math.random()<.5;
   const faltam=RAROS.filter(([sl,k])=>!temRaro(sl,k));const raroIt=bau&&!rare&&faltam.length&&Math.random()<.4?faltam[Math.floor(Math.random()*faltam.length)]:null;if(raroIt)S.raros=(S.raros||[]).concat(raroIt[0]+':'+raroIt[1]);
-  const xp0=S.xp,bl0=S.blocos,lv0=LV(),sess0=S.sess;S.xp+=xp;S.blocos+=bl;const lv1=LV();if(bau)S.sess+=1;const tw=completed?acenderTorre():null;if(T.coragem)S.coragem+=1;if(rare)S.adesivo=true;
-  if(simMin>.05){S.log.push({t:Date.now(),min:Math.round(simMin*10)/10,done:!!completed,down:!!T.downshift,cor:!!T.coragem,gear:T.gear,demo:!!S.demo,bau:!!bau,cambio:S.cambio,carro:S.carro});if(S.log.length>300)S.log.splice(0,S.log.length-300);}
+  const xp=o.xp,bl=o.bl,xp0=S.xp,bl0=S.blocos,lv0=LV(),sess0=S.sess;S.xp+=xp;S.blocos+=bl;const lv1=LV();if(bau)S.sess+=1;const tw=completed?acenderTorre(o.t,o.reg):null;if(o.coragem)S.coragem+=1;if(rare)S.adesivo=true;
+  if(o.log){o.log.bau=!!bau;S.log.push(o.log);S.log.sort((a,b)=>a.t-b.t);if(S.log.length>300)S.log.splice(0,S.log.length-300);}
   save();
   const trofs=checkTrofeus(),news=lv1>lv0?novidades(lv0,lv1):[];
   const reveals=[{kind:'xp',num:xp,label:'XP'},{kind:'bl',num:bl,label:'blocos'}],tokens=[{svg:TOK.xp,val:'+'+xp,label:'XP',big:1},{svg:TOK.bl,val:'+'+bl,label:'blocos',big:1}];
   if(tw&&tw.nova){reveals.push({kind:'torre',big:'Torre acesa!',label:tw.rg.nome+': '+tw.n+' de '+TORRES_REG});tokens.push({svg:TOK.torre,val:'Torre '+tw.n+'/'+TORRES_REG,label:tw.rg.nome});
     if(tw.abriu){reveals.push({kind:'torre',big:'Região nova!',label:tw.abriu.nome+' abriu no mapa',rare:1});tokens.push({svg:TOK.torre,val:tw.abriu.nome,label:'região nova!',rare:1});}}
-  else if(tw&&tw.hoje)tokens.push({svg:TOK.torre,val:'Amanhã',label:'acende outra torre'});
+  else if(tw&&tw.hoje)tokens.push(tw.passado?{svg:TOK.torre,val:'Já acesa',label:'a torre desse dia'}:{svg:TOK.torre,val:'Amanhã',label:'acende outra torre'});
   else if(tw&&tw.completa)tokens.push({svg:TOK.torre,val:'Completa',label:tw.rg.nome});
-  if(completed&&!T.downshift){reveals.push({kind:'marcha',big:'Marcha '+GEARS[T.gear].nome,label:'cumprida do início ao fim'});tokens.push({svg:TOK.marcha,val:'Marcha',label:'cumprida'});}
-  if(T.coragem){reveals.push({kind:'cor',big:'Selo de coragem',label:'cansou e voltou a pedalar'});tokens.push({svg:TOK.cor,val:'Coragem',label:'selo'});}
+  if(o.marcha){reveals.push({kind:'marcha',big:'Marcha '+GEARS[T.gear].nome,label:'cumprida do início ao fim'});tokens.push({svg:TOK.marcha,val:'Marcha',label:'cumprida'});}
+  if(o.coragem){reveals.push({kind:'cor',big:'Selo de coragem',label:'cansou e voltou a pedalar'});tokens.push({svg:TOK.cor,val:'Coragem',label:'selo'});}
   trofs.forEach(t=>reveals.push({kind:'trof',c:TIER[t.tier][0],big:'Troféu!',label:t.nome,rare:1}));
   if(trofs.length===1)tokens.push({svg:TOK.trof(hx(TIER[trofs[0].tier][0])),val:trofs[0].nome,label:'troféu novo',rare:1});else if(trofs.length)tokens.push({svg:TOK.trof('#ffd23f'),val:trofs.length+' troféus',label:'novos na estante',rare:1});
   if(rare){reveals.push({kind:'raro',big:'Item raro!',label:'Adesivo de raio para o carro',rare:1});tokens.push({svg:TOK.raro,val:'Raro!',label:'adesivo de raio',rare:1});}
   if(raroIt){const tb=raroIt[0]==='costas'?COSTAS:MAOS,nm=tb[raroIt[1]].nome;reveals.push({kind:'raro',big:'Item raro!',label:nm+' para o avatar',rare:1});tokens.push({svg:raroIt[0]==='costas'?TH.costas(raroIt[1]):TH.mao(raroIt[1]),val:nm,label:'item raro (Casa)',rare:1});}
   if(lv1>lv0)reveals.push({kind:'nivel',big:'Nível '+lv1+'!',label:news.length?'liberou '+news.length+(news.length>1?' novidades':' novidade'):'subiu de nível',rare:1});
   premioTaps=0;
-  Premio.start({bau,completed,falta:Math.max(1,Math.ceil(10-simMin)),reveals,tokens,news,xp0,xp1:S.xp,bl0,bl1:S.blocos,lv0,lv1,xpGain:xp,blGain:bl,ticket:bau&&sess0<3&&S.sess>=3});}
+  Premio.start({bau,completed,falta:o.falta,reveals,tokens,news,xp0,xp1:S.xp,bl0,bl1:S.blocos,lv0,lv1,xpGain:xp,blGain:bl,ticket:bau&&sess0<3&&S.sess>=3});}
 $('#pCont').addEventListener('click',()=>Premio.continuar());
 $('#pTkCont').addEventListener('click',()=>Premio.continuar());
 $('#nvOk').addEventListener('click',()=>{SFX.select();closeModal();});
@@ -2479,9 +2559,64 @@ $('#mathOk').addEventListener('click',()=>{if(!P.math)return;
   if(+$('#mathA').value===P.math.a*P.math.b){S.pin=null;S.lockUntil=0;save();P.math=null;P.mode='new1';P.buf='';SFX.chime();renderPin();}
   else{SFX.bloop();P.math=newMath();$('#mathA').value='';$('#mathMsg').textContent='Resposta errada. Tente com estes números.';$('#mathQ').textContent=P.math.a+' × '+P.math.b+' = ?';}});
 
-const DT=[['niveis','Níveis'],['inv','Invenções'],['resg','Resgates'],['rec','Recados'],['rel','Relatório'],['cal','Calendário'],['aju','Ajustes']];
+
+/* ================= PEDALADA LIVRE: registro e piloto automático ================= */
+const FACES={
+  leve:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="8" fill="#5ccb3a" stroke="#0f1530" stroke-width="3"/><rect x="11" y="14" width="5" height="5" fill="#0f1530"/><rect x="24" y="14" width="5" height="5" fill="#0f1530"/><path d="M12 25q8 6 16 0" fill="none" stroke="#0f1530" stroke-width="3" stroke-linecap="round"/></svg>',
+  medio:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="8" fill="#ffd23f" stroke="#0f1530" stroke-width="3"/><rect x="11" y="14" width="5" height="5" fill="#0f1530"/><rect x="24" y="14" width="5" height="5" fill="#0f1530"/><path d="M13 27h14" stroke="#0f1530" stroke-width="3" stroke-linecap="round"/><path d="M31 9q2 3 0 5" fill="none" stroke="#3ff0ff" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  puxado:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="8" fill="#ff5a4e" stroke="#0f1530" stroke-width="3"/><path d="M10 13l6 3M30 13l-6 3" stroke="#0f1530" stroke-width="3" stroke-linecap="round"/><rect x="11" y="17" width="5" height="4" fill="#0f1530"/><rect x="24" y="17" width="5" height="4" fill="#0f1530"/><rect x="13" y="25" width="14" height="6" rx="2" fill="#fff" stroke="#0f1530" stroke-width="2.4"/><path d="M33 6q3 4 0 7M7 6q-3 4 0 7" fill="none" stroke="#3ff0ff" stroke-width="2.4" stroke-linecap="round"/></svg>'};
+const ESF_TXT={leve:'Pedal tranquilo',medio:'Suou um pouco',puxado:'Foi puxado!'};
+const SEMANA=['dom','seg','ter','qua','qui','sex','sáb'];
+const REG={dia:0,min:20,esf:'medio',modo:'reg'};
+function diaT(off){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-off);return d.getTime();}
+function regT(){if(REG.modo==='auto')return Date.now();if(REG.dia===0)return Date.now();return diaT(REG.dia);}
+function renderReg(){
+  $('#regDiaBox').hidden=REG.modo==='auto';
+  $('#regTitle').textContent=REG.modo==='auto'?'Chegamos!':'Diário de bordo';
+  $('#regSub').textContent=REG.modo==='auto'?'A Faísca trouxe o carro. Confere os minutos e conta como foi.':'Pedalou vendo um vídeo? Conta pra Faísca, que ela leva a energia até a torre!';
+  $('#regDias').innerHTML=Array.from({length:7},(_,i)=>{const d=new Date(diaT(i)),lbl=i===0?'hoje':i===1?'ontem':SEMANA[d.getDay()],lit=torreNoDia(diaT(i));
+    return '<button class="rday'+(REG.dia===i?' on':'')+'" data-rd="'+i+'" aria-label="'+d.getDate()+'/'+(d.getMonth()+1)+'"><b>'+d.getDate()+'</b>'+lbl+(lit?'<span class="dot">'+STK.torre+'</span>':'')+'</button>';}).join('');
+  $('#regMin').textContent=REG.min;
+  $('#regQ').innerHTML=[10,15,20,30,45,60].map(m=>'<button data-rq="'+m+'" class="'+(REG.min===m?'on':'')+'">'+m+'</button>').join('');
+  $('#regEsf').innerHTML=Object.keys(ESF).map(k=>'<button class="opt'+(REG.esf===k?' on':'')+'" data-re="'+k+'">'+FACES[k]+'<b style="font-size:20px">'+ESF[k].nome+'</b>'+ESF_TXT[k]+'</button>').join('');
+  const v=valorLivre(REG.min,REG.esf),t=regT(),jaTorre=torreNoDia(t),rg=REGIOES[REG_IDX[regAtual()]];
+  let h='<span>+'+v.xp+' XP</span><span>+'+v.bl+' blocos</span>'+(v.bau?'<span class="ok">Baú</span>':'');
+  if(v.torre&&!jaTorre&&!regDone(rg.id))h+='<span class="ok">Torre em '+rg.nome+'</span>';
+  h+='<p>'+(v.torre?(jaTorre?'A torre desse dia já está acesa. Os minutos valem XP e blocos.':''):'Com '+TORRE_MIN+' minutos ou mais, acende uma torre.')+(v.bau?'':(v.torre?'':' ')+'Com 10 minutos já ganha o baú.')+'</p>';
+  $('#regPrev').innerHTML=h.replace('<p></p>','');}
+function openReg(modo,min){REG.modo=modo||'reg';REG.dia=0;if(min!=null)REG.min=clamp(min,1,REG_MAX);REG.esf=REG.esf||'medio';openModal('#M-reg');renderReg();
+  dica('registro','Aqui você conta a pedalada que fez vendo vídeo. Escolha o dia, os minutos e como foi!');}
+$('#M-reg').addEventListener('click',e=>{const b=e.target.closest('[data-rd],[data-rm],[data-rq],[data-re]');if(!b)return;const d=b.dataset;
+  if(d.rd!=null){REG.dia=+d.rd;SFX.select();buzz(8);}
+  else if(d.rm){REG.min=clamp(REG.min+(+d.rm),1,REG_MAX);tone(300+REG.min*8,.06,'square',.04);buzz(6);const o=$('.odo');o.classList.remove('wob');void o.offsetWidth;o.classList.add('wob');}
+  else if(d.rq){REG.min=+d.rq;SFX.select();buzz(8);}
+  else if(d.re){REG.esf=d.re;d.re==='puxado'?SFX.horn():d.re==='leve'?SFX.bloop():SFX.boing();buzz(12);}
+  renderReg();});
+$('#regOk').addEventListener('click',()=>{const o={min:REG.min,esf:REG.esf,t:regT(),tipo:REG.modo,reg:REG.modo==='auto'&&S.auto?S.auto.reg:regAtual()};
+  if(REG.modo==='auto')S.auto=null;
+  if(S.regAprov){o.id=uid();(S.regPend=S.regPend||[]).push(o);save();closeModal();refreshAuto();SFX.chime();buzz([20,30,20]);
+    falar('Anotado! Agora o pai confere e libera o baú.');return;}
+  save();closeModal();refreshAuto();SFX.fanfare();buzz([40,30,80]);bauLivre(o);});
+/* piloto automático */
+let autoSel='campos';
+function openAuto(reg){autoSel=regOpen(reg)?reg:regAtual();$('#autoReg').textContent=REGIOES[REG_IDX[autoSel]].nome;openModal('#M-auto');}
+$('#autoGo').addEventListener('click',()=>{S.auto={t0:Date.now(),reg:autoSel};save();closeModal();SFX.horn();buzz([30,20,30]);go('vila');refreshAuto();
+  setTimeout(()=>falar('Deixa comigo! Pedala aí e curte o vídeo. Quando acabar, toque em Cheguei!'),500);});
+function autoMin(){return S.auto?Math.floor((Date.now()-S.auto.t0)/60000):0;}
+function refreshAuto(){const on=!!S.auto,b=$('#autoB');if(!b)return;b.hidden=!on;$('#bReg').hidden=on;
+  if(on){const m=autoMin(),rg=REGIOES[REG_IDX[S.auto.reg]]||REGIOES[0];$('#autoT').textContent=(m<1?'menos de 1 min':m+' min')+' · indo para '+rg.nome;}}
+setInterval(()=>{if(curName==='vila')refreshAuto();},5000);
+$('#autoOk').addEventListener('click',()=>{const m=autoMin();
+  if(m<1){SFX.bloop();buzz(12);falar('Opa, ainda nem deu um minuto! Pedala mais um pouco e volta aqui.');return;}
+  SFX.chime();buzz([20,30,20]);openReg('auto',Math.min(m,REG_MAX));});
+$('#autoX').addEventListener('click',()=>{if(!S.auto)return;if(!S.autoSure){S.autoSure=1;SFX.bloop();falar('Toque no X de novo para cancelar o piloto automático.');setTimeout(()=>S.autoSure=0,3000);return;}
+  S.auto=null;S.autoSure=0;save();refreshAuto();SFX.select();});
+$('#bReg').addEventListener('click',()=>{SFX.chime();buzz(10);openReg('reg');});
+function tripLbl(v){return v.tipo?(v.tipo==='auto'?'piloto automático':'registrada')+(v.esf&&ESF[v.esf]?' · '+ESF[v.esf].nome.toLowerCase():''):'marcha '+((GEARS[v.gear]||{}).nome||'?');}
+
+const DT=[['niveis','Níveis'],['ped','Pedaladas'],['inv','Invenções'],['resg','Resgates'],['rec','Recados'],['rel','Relatório'],['cal','Calendário'],['aju','Ajustes']];
 const TNAME={plano:'Plano',subida:'Subida',descida:'Descida',lama:'Lama',gelo:'Gelo'};
-const dBadge=k=>k==='inv'?S.inv.filter(v=>!v.adapt).length:k==='resg'?S.pedidos.filter(p=>p.st==='pedido').length:0;
+const dBadge=k=>k==='ped'?(S.regPend||[]).length:k==='inv'?S.inv.filter(v=>!v.adapt).length:k==='resg'?S.pedidos.filter(p=>p.st==='pedido').length:0;
 function flash(m){const e=$('#dMsg');if(e)e.textContent=m;}
 function calRows(){return TERRS.map(s=>{const r=CAL_R[s.t]||[-2,2],c=calOf(s.t);
   return '<div class="calr"><div class="row"><b class="grow">'+TNAME[s.t]+'</b><div class="stp"><button class="btn sm ghost" data-cal="'+s.t+'" data-d="-1"'+(c<=r[0]?' disabled':'')+' aria-label="Diminuir '+TNAME[s.t]+'">&minus;</button><b>'+(c>0?'+':'')+c+'</b><button class="btn sm ghost" data-cal="'+s.t+'" data-d="1"'+(c>=r[1]?' disabled':'')+' aria-label="Aumentar '+TNAME[s.t]+'">+</button></div></div>'
@@ -2489,6 +2624,11 @@ function calRows(){return TERRS.map(s=>{const r=CAL_R[s.t]||[-2,2],c=calOf(s.t);
 const VIEWS={
   niveis:()=>'<div class="dcard"><b>Nível máximo confortável: <span id="maxLbl">'+S.nivMax+'</span></b><input type="range" id="maxR" min="4" max="10" step="1" value="'+S.nivMax+'" aria-label="Nível máximo confortável"><p>Nenhum trecho passa desse nível, qualquer que seja o pneu ou o ajuste.</p></div>'
     +'<div class="dcard"><b>Ajuste por terreno</b><p>Some ou tire até 2 níveis de um terreno. A descida só pode subir 1, porque é recarga e descanso. Os números mostram o nível final com cada pneu e o câmbio atual ('+CAMBIO[S.cambio].nome.toLowerCase()+'). O torque tira 1 da subida e põe 1 no gelo.</p><div id="calBody">'+calRows()+'</div></div>',
+  ped:()=>{const pend=S.regPend||[],L=S.log.filter(v=>v.tipo).slice(-8).reverse();
+    return '<div class="dcard"><b>Pedaladas sem a viagem guiada</b><p>O piloto pode registrar uma pedalada feita vendo vídeo (botão Registrar na Vila) ou usar o piloto automático. Vale o mesmo XP por minuto da viagem guiada, com no máximo '+REG_MAX+' minutos por registro. Com '+TORRE_MIN+' minutos ou mais acende uma torre, uma por dia.</p>'
+      +'<label class="toggle"><input type="checkbox" id="regAprovM"'+(S.regAprov?' checked':'')+'> Registros precisam da minha aprovação</label></div>'
+      +(pend.length?'<h3>Esperando aprovação</h3>'+pend.map(p=>{const d=new Date(p.t);return '<div class="dcard"><b>'+d.getDate()+'/'+(d.getMonth()+1)+' · '+p.min+' min<span class="pill wait">'+(ESF[p.esf]||ESF.medio).nome+'</span></b><p>'+(p.tipo==='auto'?'Piloto automático':'Registro')+'.</p><div class="row"><button class="btn sm" data-rp="ok" data-id="'+p.id+'">Aprovar e abrir o baú</button><button class="btn sm ghost" data-rp="no" data-id="'+p.id+'">Não valeu</button></div></div>';}).join(''):'')
+      +'<div class="dcard"><b>Últimos registros</b>'+(L.length?L.map(v=>'<div class="trip"><span class="grow">'+fdate(v.t)+' · '+tripLbl(v)+' · '+Math.round(v.min)+' min</span><span class="pill'+(v.done?'':' wait')+'">'+(v.done?'Torre':'Sem torre')+'</span></div>').join(''):'<p>Nenhum ainda.</p>')+'</div>';},
   inv:()=>!S.inv.length?'<div class="dcard"><p>Nenhuma invenção ainda. Quando o piloto mandar uma, ela aparece aqui.</p></div>':S.inv.map((v,i)=>{
     const pend=!v.adapt;
     return '<div class="dcard"><b>'+esc(v.nome)+'<span class="pill'+(pend?' wait':'')+'">'+esc(v.st)+'</span></b><p>Ideia: '+esc(v.ideia)+'</p>'
@@ -2511,7 +2651,7 @@ const VIEWS={
     const mx=Math.max(10,...per.map(x=>x.min)),nd=L.filter(v=>v.demo).length;
     return '<div class="dcard"><b>Resumo</b><div class="stats"><div><b>'+L.length+'</b><span>viagens registradas</span></div><div><b>'+Math.round(tot)+'</b><span>minutos pedalados</span></div><div><b>'+S.torres+'</b><span>torres acesas</span></div><div><b>'+Math.min(S.sess,3)+'/3</b><span>viagens da semana</span></div><div><b>'+L.filter(v=>v.down).length+'</b><span>desceu de marcha</span></div><div><b>'+S.coragem+'</b><span>selos de coragem</span></div></div></div>'
       +'<div class="dcard"><b>Minutos nos últimos 7 dias</b><div class="bars">'+per.map(x=>'<div><span>'+Math.round(x.min)+'</span><div class="bw"><i style="height:'+Math.round(x.min/mx*100)+'%"></i></div><span>'+WD[x.d.getDay()]+'</span></div>').join('')+'</div></div>'
-      +'<div class="dcard"><b>Últimas viagens</b>'+(L.length?L.slice(-8).reverse().map(v=>'<div class="trip"><span class="grow">'+fdate(v.t)+' · marcha '+((GEARS[v.gear]||{}).nome||'?')+' · '+Math.round(v.min)+' min</span><span class="pill'+(v.done?'':' wait')+'">'+(v.done?'Completa':'Parcial')+'</span>'+(v.down?'<span class="pill wait">Desceu de marcha</span>':'')+(v.cor?'<span class="pill">Coragem</span>':'')+'</div>').join(''):'<p>Nenhuma viagem registrada ainda. As próximas viagens aparecem aqui.</p>')
+      +'<div class="dcard"><b>Últimas viagens</b>'+(L.length?L.slice(-8).reverse().map(v=>'<div class="trip"><span class="grow">'+fdate(v.t)+' · '+tripLbl(v)+' · '+Math.round(v.min)+' min</span><span class="pill'+(v.done?'':' wait')+'">'+(v.done?'Completa':'Parcial')+'</span>'+(v.down?'<span class="pill wait">Desceu de marcha</span>':'')+(v.cor?'<span class="pill">Coragem</span>':'')+'</div>').join(''):'<p>Nenhuma viagem registrada ainda. As próximas viagens aparecem aqui.</p>')
       +(nd?'<p>'+nd+(nd>1?' viagens foram feitas':' viagem foi feita')+' em modo demonstração (1 minuto = 3 segundos). Os minutos já estão convertidos.</p>':'')+'</div>';},
   aju:()=>'<div class="dcard"><b>Teste</b><label class="toggle"><input type="checkbox" id="demoM"'+(S.demo?' checked':'')+'> Modo demonstração (1 minuto = 3 segundos)</label><label class="toggle"><input type="checkbox" id="unlockM"'+(S.unlockAll?' checked':'')+'> Liberar todos os itens (carros, motores, câmbio, cores, corpos e roupas)</label></div>'
     +'<div class="dcard"><b>Backup do progresso</b><p>O progresso fica só neste aparelho. Gere o código, guarde em um lugar seguro e cole em outro aparelho para continuar de onde parou.</p><div class="row"><button class="btn sm" data-aj="exp">Gerar código</button><button class="btn sm ghost" data-aj="imp">Restaurar</button></div><div class="field"><textarea id="bkTxt" aria-label="Código de backup" placeholder="O código aparece aqui. Para restaurar, cole o código e toque em Restaurar."></textarea></div></div>'
@@ -2521,9 +2661,11 @@ const VIEWS={
 function renderDad(){$('#dTabs').innerHTML=DT.map(([k,l])=>{const n=dBadge(k);return '<button class="dtab'+(P.tab===k?' on':'')+'" data-dt="'+k+'">'+l+(n?' <span class="badge">'+n+'</span>':'')+'</button>';}).join('');
   $('#dBody').innerHTML='<p class="small dmsg" id="dMsg" role="status"></p>'+VIEWS[P.tab]();}
 $('#dadView').addEventListener('input',e=>{if(e.target.id!=='maxR')return;S.nivMax=+e.target.value;save();$('#maxLbl').textContent=S.nivMax;$('#calBody').innerHTML=calRows();tone(300+S.nivMax*60,.06,'square',.04);});
-$('#dadView').addEventListener('change',e=>{if(e.target.id==='demoM'){S.demo=e.target.checked;save();}else if(e.target.id==='unlockM'){S.unlockAll=e.target.checked;save();SFX.select();}});
+$('#dadView').addEventListener('change',e=>{if(e.target.id==='regAprovM'){S.regAprov=e.target.checked;save();SFX.select();return;}if(e.target.id==='demoM'){S.demo=e.target.checked;save();}else if(e.target.id==='unlockM'){S.unlockAll=e.target.checked;save();SFX.select();}});
 $('#dadView').addEventListener('click',e=>{if(e.target.closest('#calPai')){calClick(e,()=>{$('#calPai').innerHTML=calHTML();});return;}const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.dt){P.tab=d.dt;P.sure=false;SFX.select();renderDad();return;}
+  if(d.rp){const L=S.regPend||[],i=L.findIndex(x=>x.id===d.id);if(i<0)return;const p=L.splice(i,1)[0];save();
+    if(d.rp==='ok'){closeModal();SFX.fanfare();bauLivre(p);}else{addRecado('A pedalada de '+p.min+' minutos não entrou desta vez. Fala com o pai!','auto');SFX.select();renderDad();flash('Registro descartado.');}return;}
   if(d.cal){const r=CAL_R[d.cal]||[-2,2];S.cal[d.cal]=clamp(calOf(d.cal)+(+d.d),r[0],r[1]);save();SFX.select();renderDad();return;}
   if(d.inv){const v=S.inv[+d.i];if(!v)return;
     if(d.inv==='ok'){const t=($('#ad'+d.i).value||'').trim();if(!t){SFX.bloop();flash('Escreva como deixar a invenção segura antes de aprovar.');return;}
@@ -2921,10 +3063,11 @@ document.addEventListener('visibilitychange',()=>Musica.sync());
 /* ---------------- calendário ---------------- */
 const MESES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const dkey=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
-function diasLog(){const m={};S.log.forEach(v=>{const k=dkey(new Date(v.t));const o=m[k]||(m[k]={min:0,n:0,done:0,bau:0,cor:0,parcial:0,trips:[]});
+function diasLog(){const m={};S.log.forEach(v=>{const k=dkey(new Date(v.t));const o=m[k]||(m[k]={min:0,n:0,done:0,bau:0,cor:0,parcial:0,tela:0,trips:[]});if(v.tipo)o.tela++;
   o.min+=v.min||0;o.n++;if(v.done)o.done++;else o.parcial++;if(v.bau)o.bau++;if(v.cor)o.cor++;o.trips.push(v);});return m;}
 function sequencia(m){let n=0;const d=new Date();d.setHours(12,0,0,0);if(!m[dkey(d)])d.setDate(d.getDate()-1);while(m[dkey(d)]){n++;d.setDate(d.getDate()-1);}return n;}
 const STK={
+  tela:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3" fill="#b05cff" stroke="#0f1530" stroke-width="2"/><path d="M10 8v6l5-3z" fill="#fff"/><path d="M8 21h8" stroke="#0f1530" stroke-width="2.4" stroke-linecap="round"/></svg>',
   torre:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-7z" fill="#3ff0ff" stroke="#0f1530" stroke-width="2" stroke-linejoin="round"/></svg>',
   parcial:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="16" r="4" fill="none" stroke="#ffd23f" stroke-width="2.6"/><circle cx="18" cy="16" r="4" fill="none" stroke="#ffd23f" stroke-width="2.6"/><path d="M6 16l4-7h6l2 7M10 9 8 6" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   bau:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.9z" fill="#ffd23f" stroke="#0f1530" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -2939,12 +3082,12 @@ function calHTML(){const m=diasLog(),first=new Date(CAL.y,CAL.m,1),dim=new Date(
   h+='<div class="calgrid">'+['D','S','T','Q','Q','S','S'].map(w=>'<i class="wd">'+w+'</i>').join('');
   for(let i=0;i<first.getDay();i++)h+='<i></i>';
   for(let d=1;d<=dim;d++){const k=dkey(new Date(CAL.y,CAL.m,d)),o=m[k];let st='';
-    if(o){if(o.done)st+=STK.torre;else if(o.parcial)st+=STK.parcial;if(o.bau)st+=STK.bau;if(o.cor)st+=STK.cor;}
+    if(o){if(o.done)st+=STK.torre;else if(o.parcial)st+=STK.parcial;if(o.bau)st+=STK.bau;if(o.cor)st+=STK.cor;if(o.tela)st+=STK.tela;}
     h+='<button class="cd'+(o?' tem':'')+(o&&o.done?' ok':'')+(k===today?' hoje':'')+(k===CAL.sel?' sel':'')+'" data-cday="'+k+'"><span>'+d+'</span><div class="stk">'+st+'</div></button>';}
-  h+='</div><div class="callegend"><span>'+STK.torre+'Torre acesa</span><span>'+STK.parcial+'Pedalou</span><span>'+STK.bau+'Baú</span><span>'+STK.cor+'Coragem</span></div>';
+  h+='</div><div class="callegend"><span>'+STK.torre+'Torre acesa</span><span>'+STK.parcial+'Pedalou</span><span>'+STK.bau+'Baú</span><span>'+STK.cor+'Coragem</span><span>'+STK.tela+'Com vídeo</span></div>';
   const o=CAL.sel&&m[CAL.sel];
   if(CAL.sel){const dd=CAL.sel.split('-');h+='<div class="caldet"><b>'+(+dd[2])+' de '+MESES[+dd[1]-1].toLowerCase()+'</b>'+(o?'<p>'+o.n+(o.n>1?' viagens':' viagem')+' · '+Math.round(o.min)+' min'+(o.done?' · torre acesa':'')+(o.bau?' · baú':'')+(o.cor?' · coragem':'')+'</p>'
-    +(CAL.pai?o.trips.map(v=>'<div class="trip"><span class="grow">'+fdate(v.t).slice(6)+' · marcha '+((GEARS[v.gear]||{}).nome||'?')+' · '+Math.round(v.min)+' min</span><span class="pill'+(v.done?'':' wait')+'">'+(v.done?'Completa':'Parcial')+'</span>'+(v.down?'<span class="pill wait">Desceu</span>':'')+'</div>').join(''):''):'<p>Nenhuma viagem neste dia.</p>')+'</div>';}
+    +(CAL.pai?o.trips.map(v=>'<div class="trip"><span class="grow">'+fdate(v.t).slice(6)+' · '+tripLbl(v)+' · '+Math.round(v.min)+' min</span><span class="pill'+(v.done?'':' wait')+'">'+(v.done?'Completa':'Parcial')+'</span>'+(v.down?'<span class="pill wait">Desceu</span>':'')+'</div>').join(''):''):'<p>Nenhuma viagem neste dia.</p>')+'</div>';}
   return h;}
 function calInit(){const d=new Date();CAL.y=d.getFullYear();CAL.m=d.getMonth();CAL.sel='';}
 function calClick(e,rerender){const b=e.target.closest('[data-cm],[data-cday]');if(!b)return false;
@@ -3193,7 +3336,7 @@ const mapa=(function(){
       else if(!regOpen(sel))body='<div class="mnote">'+LKsvg+'<span>'+lockMsg(sel)+'</span></div><div class="row mact"><button class="btn ghost" data-a="ilha">Ilha</button><span class="grow"></span><button class="btn" data-a="ir">Ir para '+info(regAtual()).nome+'</button></div>';
       else{const hoje=torreHoje(),n=regLit(sel);
         const nota=regDone(sel)?'Região completa. Viajar aqui vale XP e blocos.':hoje?'A torre de hoje já acendeu. Amanhã acende a próxima. Viajar hoje ainda vale XP e blocos.':'Uma viagem completa hoje acende a torre '+(n+1)+' de '+TORRES_REG+'.';
-        const tem=!!MARCOS[sel];body=routeHTML(sel)+'<div class="mnote">'+TWsvg(!hoje&&!regDone(sel))+'<span>'+nota+'</span></div><div class="row mact"><button class="btn ghost" data-a="ilha">Ilha</button>'+(tem?'<button class="btn ghost" data-a="entrar">Entrar</button>':'')+'<span class="grow"></span><button class="btn big" data-a="viajar">'+(tem?'Viajar':'Viajar aqui')+'</button></div>';}
+        const tem=!!MARCOS[sel];body=routeHTML(sel)+'<div class="mnote">'+TWsvg(!hoje&&!regDone(sel))+'<span>'+nota+'</span></div><button class="mauto" data-a="auto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M10 8v6l5-3z" fill="currentColor"/></svg><span>Vai ver vídeo? <b>Piloto automático</b></span></button><div class="row mact"><button class="btn ghost" data-a="ilha">Ilha</button>'+(tem?'<button class="btn ghost" data-a="entrar">Entrar</button>':'')+'<span class="grow"></span><button class="btn big" data-a="viajar">'+(tem?'Viajar':'Viajar aqui')+'</button></div>';}
       el.innerHTML='<div class="row mhead"><i class="msw" style="background:'+I.cor+'"></i><div class="grow"><h3>'+I.nome+'</h3><span class="mpill '+st[1]+'">'+st[0]+'</span></div>'+tows+'</div><p class="small">'+I.desc+'</p>'+body;}
     $('#mTitle').textContent=mode==='ilha'?'Mapa da Ilha':info(sel).nome;
     $('#mTorres').innerHTML=TWsvg(true)+'<b>'+S.torres+'</b>';
@@ -3206,7 +3349,8 @@ const mapa=(function(){
     else if(v==='vila'){SFX.select();go('vila');}
     else if(v==='ir'){SFX.select();focusRegion(regAtual());}
     else if(v==='entrar'){SFX.chime();buzz([20,30,20]);go('regiao');}
-    else if(v==='viajar'){SFX.chime();buzz([30,30,30]);setRota(sel);save();openMarcha();}});
+    else if(v==='viajar'){SFX.chime();buzz([30,30,30]);setRota(sel);save();openMarcha();}
+    else if(v==='auto'){SFX.chime();buzz(15);openAuto(sel);}});
   $('#mBack').addEventListener('click',()=>{SFX.select();if(mode==='regiao')showIsland();else go('vila');});
   $('#mTorres').addEventListener('click',()=>{SFX.chime();aviso(S.torres+(S.torres===1?' torre acesa':' torres acesas')+' na ilha.');});
   const lbl={};
